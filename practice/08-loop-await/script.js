@@ -12,12 +12,20 @@
 // Processed 3
 // All done
 
-function delay(ms, value) {
-  return new Promise((resolve) => {
-    setTimeout(() => resolve(value), ms);
-  });
-}
+  function delay(ms, value) {
+    return new Promise((resolve) => {
+      setTimeout(() => resolve(value), ms);
+    });
+  }
 
-const ids = [1, 2, 3];
+  const ids = [1, 2, 3];
 
-// your code
+  // your code
+  async function main() {
+    for (const id of ids) {
+      await delay(200);
+      console.log("Processed " + id);
+    }
+    console.log("All done");
+  }
+  main(); 
