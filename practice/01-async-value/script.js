@@ -10,3 +10,11 @@
 // Hello, Aisha!
 
 // your code
+async function getGreeting() {
+    return "Hello, Aisha!";
+}
+const result = getGreeting();
+console.log(result instanceof Promise);
+result.then((greet) => {
+    console.log(greet);
+});
