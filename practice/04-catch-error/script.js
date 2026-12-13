@@ -25,3 +25,13 @@ function loadData(shouldFail) {
 const shouldFail = true;
 
 // your code
+async function main() {
+  try {
+    const data = await loadData(shouldFail);
+    console.log( data);
+  }
+  catch (error) {
+    console.log( "Error: " + error.message);
+  }
+}
+main();
