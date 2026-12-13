@@ -17,3 +17,10 @@ function getDiscount() {
 }
 
 // your code
+async function getFinalPrice() {
+  const price = await getPrice();
+  const discount = await getDiscount();
+  const result = price - price * discount;
+  console.log("Price to pay: " + result);
+}
+getFinalPrice();
