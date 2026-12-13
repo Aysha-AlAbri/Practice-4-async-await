@@ -21,3 +21,10 @@ function loadOrders(userId) {
 }
 
 // your code
+async function main() {
+  const user = await loadUser(1);
+  const orders = await loadOrders(user.id);
+  console.log(`${user.name} has ${orders.length} orders: ${orders.join(", ")}`);
+}
+
+main();
